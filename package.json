@@ -1,0 +1,15 @@
+{
+  "name": "six-dept-story-workbench",
+  "version": "1.0.0",
+  "description": "六部门小说剧本导演工作台 — 基于 Leos 六角色导演组思维模型，通过 Magpie 网关调用 WorkBuddy 多模型协同创作小说与剧本",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "check": "node --check server/index.js && node --check server/storage.js && node --check server/departments.js && node --check server/configurator.js && node --check server/magpie.js && node --check server/validators.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
